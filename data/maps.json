@@ -1,0 +1,37 @@
+[
+ {
+  "id": "prado",
+  "n": "Prado Encantado",
+  "bg": "#0a2016"
+ },
+ {
+  "id": "ruinas",
+  "n": "Ruinas Antiguas",
+  "bg": "#09060f"
+ },
+ {
+  "id": "volcan",
+  "n": "Volcán Ardiente",
+  "bg": "#120706"
+ },
+ {
+  "id": "glaciar",
+  "n": "Glaciar Eterno",
+  "bg": "#060b12"
+ },
+ {
+  "id": "bosque",
+  "n": "Bosque Marchito",
+  "bg": "#060d07"
+ },
+ {
+  "id": "desierto",
+  "n": "Desierto Maldito",
+  "bg": "#120e06"
+ },
+ {
+  "id": "marea",
+  "n": "Costa de la Marea",
+  "bg": "#05090d"
+ }
+]
